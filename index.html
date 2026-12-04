@@ -4,40 +4,77 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zhixing Zhang</title>
-  <meta name="description" content="Academic homepage of Zhixing Zhang.">
+  <meta name="description" content="Zhixing Zhang’s work on robot motion control, including magnetic capsule robots, wheel-legged balancing robots, and visual servoing.">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <main class="page">
     <header class="intro" aria-labelledby="name">
       <div class="identity">
-        <h1 id="name">Zhixing Zhang</h1>
-        <!-- 单位、个人简介：直接在对应的 p 标签中填写，可添加更多段落。 -->
-        <p class="affiliation"></p>
+        <h1 id="name">Zhixing Zhang <span class="chinese-name" lang="zh-CN">张智行</span></h1>
         <div class="biography">
-          <p></p>
+          <p>I studied robotics engineering at South China University of Technology. My interests are in robot dynamics, feedback control, and reinforcement learning.</p>
+          <p>I’ve worked on controlling a capsule robot with a magnetic field, keeping a wheel-legged robot balanced as its legs change length, and using a depth camera to guide a robot arm.</p>
         </div>
-        <!-- 个人链接：在下方填入真实链接并取消对应 a 标签的注释。 -->
         <div class="profile-links">
-          <!-- <a href="mailto:">Email</a> -->
-          <!-- <a href="assets/cv.pdf">CV</a> -->
-          <!-- <a href="">Google Scholar</a> -->
-          <!-- <a href="">GitHub</a> -->
+          <a href="mailto:zhangzhixing23@126.com">zhangzhixing23@126.com</a>
+          <a href="https://github.com/TerryZhang30">GitHub</a>
         </div>
       </div>
       <div class="portrait">
-        <!-- 头像：把照片放入 assets，取消下一行注释，并按实际文件名修改路径。 -->
-        <!-- <img src="assets/portrait.jpg" alt="Zhixing Zhang"> -->
+        <img src="assets/portrait.jpg" width="200" height="280" alt="Portrait of Zhixing Zhang">
       </div>
     </header>
 
-    <section class="research" aria-labelledby="research-title">
+    <section aria-labelledby="research-title">
       <h2 id="research-title">Research</h2>
-      <!-- 研究兴趣：在 p 标签中填写。 -->
-      <p class="interests"></p>
+      <article class="entry">
+        <h3>Reinforcement learning for magnetic capsule control</h3>
+        <p>A permanent magnet mounted on a robot arm steers a magnetic capsule without touching it. I modeled the magnetic forces in NVIDIA Isaac Gym and trained a control policy with proximal policy optimization (PPO) across parallel simulations. The policy controlled three degrees of freedom in simulation. I also explored extending it to five.</p>
+      </article>
     </section>
 
-    <section class="publications" aria-labelledby="publications-title">
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected Projects</h2>
+      <article class="entry">
+        <h3>Wheel-legged balancing robot</h3>
+        <p class="details">Project lead · July 2023 – October 2024</p>
+        <p>I derived the kinematics of the robot’s five-bar legs and linearized its dynamics to design a linear quadratic regulator (LQR). After testing the controller in MATLAB, I adapted the open-source mechanical design in SolidWorks, built the robot, and implemented the controller on an STM32. The prototype balanced on its wheels and adjusted its leg length.</p>
+      </article>
+      <article class="entry">
+        <h3>Visual servoing for a Franka Emika Panda arm</h3>
+        <p class="details">Project lead · November 2023 – May 2024</p>
+        <p>To test an adaptive controller on the Panda, I built the perception pipeline that provided object pose estimates. An NVIDIA AGX Orin processed depth camera data from an Intel RealSense D435i, and ROS nodes passed the estimates to the arm’s controller.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div class="entry">
+        <h3>South China University of Technology</h3>
+        <p class="details">September 2021 – June 2025</p>
+        <p>Undergraduate studies in <a href="https://www2.scut.edu.cn/gzic_en/2025/0825/c44834a599795/page.htm">Robotics Engineering</a>, Shien-Ming Wu School of Intelligent Engineering. GPA 3.69/4.0.</p>
+        <p>My coursework included robotics, classical control theory, artificial intelligence, and dynamical systems modeling.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="awards-title">
+      <h2 id="awards-title">Honors &amp; Awards</h2>
+      <ul class="awards">
+        <li><time datetime="2024-10">Oct 2024</time><span>Outstanding Student and Third-Class University Scholarship, South China University of Technology</span></li>
+        <li><time datetime="2023-08">Aug 2023</time><span>Provincial Third Prize, National Undergraduate Electronics Design Contest</span></li>
+        <li><time datetime="2023-07">Jul 2023</time><span>National Third Prize, China University Robot Competition (ROBOCON)</span></li>
+        <li><time datetime="2023-05">May 2023</time><span>Provincial Grand Prize, 17th Guangdong Challenge Cup for extracurricular academic and technological work</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical Skills</h2>
+      <p>C/C++, Python, MATLAB, ROS, NVIDIA Isaac Gym, SolidWorks, and STM32 development with Keil.</p>
+    </section>
+
+    <!-- 后续添加论文时，填写条目并移除 section 和 article 上的 hidden 属性。 -->
+    <section class="publications" aria-labelledby="publications-title" hidden>
       <h2 id="publications-title">Publications</h2>
       <!-- 每篇论文使用一个 article。复制整段可添加论文，填入内容后删除 hidden。
            如需突出代表作，给 article 加上 featured 类。 -->
