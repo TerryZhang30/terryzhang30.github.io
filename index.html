@@ -11,9 +11,9 @@
   <main class="page">
     <header class="intro" aria-labelledby="name">
       <div class="identity">
-        <h1 id="name">Zhixing Zhang <span class="chinese-name" lang="zh-CN">张智行</span></h1>
+        <h1 id="name">Zhixing Zhang <span class="chinese-name" lang="zh-CN">（张智行）</span></h1>
         <div class="biography">
-          <p>I studied robotics engineering at South China University of Technology. My interests are in robot dynamics, feedback control, and reinforcement learning.</p>
+          <p>I studied robotics engineering at <a href="#education-title">South China University of Technology</a>.</p>
           <p>I’ve worked on controlling a capsule robot with a magnetic field, keeping a wheel-legged robot balanced as its legs change length, and using a depth camera to guide a robot arm.</p>
         </div>
         <div class="profile-links">
@@ -21,30 +21,40 @@
           <a href="https://github.com/TerryZhang30">GitHub</a>
         </div>
       </div>
-      <div class="portrait">
+      <a class="portrait" href="assets/portrait.jpg" aria-label="View full-size portrait of Zhixing Zhang">
         <img src="assets/portrait.jpg" width="200" height="280" alt="Portrait of Zhixing Zhang">
-      </div>
+      </a>
     </header>
 
     <section aria-labelledby="research-title">
       <h2 id="research-title">Research</h2>
-      <article class="entry">
-        <h3>Reinforcement learning for magnetic capsule control</h3>
-        <p>A permanent magnet mounted on a robot arm steers a magnetic capsule without touching it. I modeled the magnetic forces in NVIDIA Isaac Gym and trained a control policy with proximal policy optimization (PPO) across parallel simulations. The policy controlled three degrees of freedom in simulation. I also explored extending it to five.</p>
+      <p class="interests">My interests are in robot dynamics, feedback control, and reinforcement learning.</p>
+      <article class="work">
+        <img class="diagram" src="assets/magnetic-capsule.png" width="720" height="456" alt="Schematic of a capsule in the field of an external permanent magnet.">
+        <div class="entry">
+          <h3>Reinforcement learning for magnetic capsule control</h3>
+          <p>A permanent magnet mounted on a robot arm steers a magnetic capsule without touching it. I modeled the magnetic forces in NVIDIA Isaac Gym and trained a control policy with proximal policy optimization (PPO) across parallel simulations. The policy controlled three degrees of freedom in simulation. I also explored extending it to five.</p>
+        </div>
       </article>
     </section>
 
     <section aria-labelledby="projects-title">
       <h2 id="projects-title">Selected Projects</h2>
-      <article class="entry">
-        <h3>Wheel-legged balancing robot</h3>
-        <p class="details">Project lead · July 2023 – October 2024</p>
-        <p>I derived the kinematics of the robot’s five-bar legs and linearized its dynamics to design a linear quadratic regulator (LQR). After testing the controller in MATLAB, I adapted the open-source mechanical design in SolidWorks, built the robot, and implemented the controller on an STM32. The prototype balanced on its wheels and adjusted its leg length.</p>
+      <article class="work">
+        <img class="diagram" src="assets/wheel-linkage.png" width="720" height="456" alt="Side-view schematic of a five-bar leg with the wheel at its lower joint.">
+        <div class="entry">
+          <h3>Wheel-legged balancing robot</h3>
+          <p class="details">Project lead · July 2023 – October 2024</p>
+          <p>I derived the kinematics of the robot’s five-bar legs and linearized its dynamics to design a linear quadratic regulator (LQR). After testing the controller in MATLAB, I adapted the open-source mechanical design in SolidWorks, built the robot, and implemented the controller on an STM32. The prototype balanced on its wheels and adjusted its leg length.</p>
+        </div>
       </article>
-      <article class="entry">
-        <h3>Visual servoing for a Franka Emika Panda arm</h3>
-        <p class="details">Project lead · November 2023 – May 2024</p>
-        <p>To test an adaptive controller on the Panda, I built the perception pipeline that provided object pose estimates. An NVIDIA AGX Orin processed depth camera data from an Intel RealSense D435i, and ROS nodes passed the estimates to the arm’s controller.</p>
+      <article class="work">
+        <img class="diagram" src="assets/visual-servoing.png" width="720" height="456" alt="Schematic of a depth camera observing an object beside a robot gripper.">
+        <div class="entry">
+          <h3>Visual servoing for a Franka Emika Panda arm</h3>
+          <p class="details">Project lead · November 2023 – May 2024</p>
+          <p>To test an adaptive controller on the Panda, I built the perception pipeline that provided object pose estimates. An NVIDIA AGX Orin processed depth camera data from an Intel RealSense D435i, and ROS nodes passed the estimates to the arm’s controller.</p>
+        </div>
       </article>
     </section>
 
@@ -96,7 +106,7 @@
       </article>
     </section>
 
-    <footer>Layout inspired by <a href="https://jonbarron.info/">Jon Barron</a>.</footer>
+    <footer>Layout inspired by <a href="https://wyhuai.github.io/info/">Yinhuai Wang</a> and <a href="https://jonbarron.info/">Jon Barron</a>.</footer>
   </main>
 </body>
 </html>
